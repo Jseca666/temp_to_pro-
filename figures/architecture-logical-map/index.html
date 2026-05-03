@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mobile Touch 当前项目逻辑架构图册</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, "Microsoft YaHei", sans-serif;
+      color: #111827;
+      background: #f8fafc;
+    }
+    header {
+      padding: 24px 32px 12px;
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      font-weight: 700;
+    }
+    p {
+      margin: 0;
+      color: #4b5563;
+      line-height: 1.6;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 16px 32px;
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+    nav a {
+      color: #0f172a;
+      text-decoration: none;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      padding: 7px 10px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    section {
+      margin: 24px 32px;
+      padding: 20px;
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+    }
+    .frame {
+      overflow: auto;
+      border: 1px solid #e5e7eb;
+      background: #ffffff;
+      min-height: 220px;
+    }
+    .frame img {
+      display: block;
+      min-width: 920px;
+      width: 100%;
+      height: auto;
+    }
+    .links {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    .links a {
+      color: #2563eb;
+      margin-right: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mobile Touch 当前项目逻辑架构图册</h1>
+    <p>按当前项目模块依赖展示分层、主链路和横切观测平面。每张图是 SVG，可以在浏览器中单独打开并放大。</p>
+  </header>
+  <nav>
+    <a href="#overview">01 当前分层</a>
+    <a href="#video">02 视频链路</a>
+    <a href="#ai">03 AI 链路</a>
+    <a href="#manual">04 手动输入</a>
+    <a href="#control">05 控制触摸</a>
+    <a href="#obs">06 观测验证</a>
+    <a href="#ideal">07 理想分层</a>
+    <a href="#business">08 业务逻辑</a>
+  </nav>
+
+  <section id="overview">
+    <h2>01 当前项目逻辑分层总览</h2>
+    <div class="frame"><img src="01-overview.svg" alt="当前项目逻辑分层总览"></div>
+    <div class="links"><a href="01-overview.svg">打开 SVG</a><a href="01-overview.mmd">Mermaid 源文件</a></div>
+  </section>
+
+  <section id="video">
+    <h2>02 视频帧链路</h2>
+    <div class="frame"><img src="02-video-frame-flow.svg" alt="视频帧链路"></div>
+    <div class="links"><a href="02-video-frame-flow.svg">打开 SVG</a><a href="02-video-frame-flow.mmd">Mermaid 源文件</a></div>
+  </section>
+
+  <section id="ai">
+    <h2>03 AI 感知、状态建模与控制意图</h2>
+    <div class="frame"><img src="03-ai-perception-state-control.svg" alt="AI 感知、状态建模与控制意图"></div>
+    <div class="links"><a href="03-ai-perception-state-control.svg">打开 SVG</a><a href="03-ai-perception-state-control.mmd">Mermaid 源文件</a></div>
+  </section>
+
+  <section id="manual">
+    <h2>04 手动输入链路</h2>
+    <div class="frame"><img src="04-manual-input-flow.svg" alt="手动输入链路"></div>
+    <div class="links"><a href="04-manual-input-flow.svg">打开 SVG</a><a href="04-manual-input-flow.mmd">Mermaid 源文件</a></div>
+  </section>
+
+  <section id="control">
+    <h2>05 控制仲裁与触摸执行链路</h2>
+    <div class="frame"><img src="05-control-arbitration-touch-flow.svg" alt="控制仲裁与触摸执行链路"></div>
+    <div class="links"><a href="05-control-arbitration-touch-flow.svg">打开 SVG</a><a href="05-control-arbitration-touch-flow.mmd">Mermaid 源文件</a></div>
+  </section>
+
+  <section id="obs">
+    <h2>06 观测验证横切层</h2>
+    <div class="frame"><img src="06-observability-crosscut.svg" alt="观测验证横切层"></div>
+    <div class="links"><a href="06-observability-crosscut.svg">打开 SVG</a><a href="06-observability-crosscut.mmd">Mermaid 源文件</a></div>
+  </section>
+
+  <section id="ideal">
+    <h2>07 理想边界清晰的项目逻辑分层总览</h2>
+    <div class="frame"><img src="07-ideal-logical-layering.svg" alt="理想边界清晰的项目逻辑分层总览"></div>
+    <div class="links"><a href="07-ideal-logical-layering.svg">打开 SVG</a><a href="07-ideal-logical-layering.mmd">Mermaid 源文件</a></div>
+  </section>
+
+  <section id="business">
+    <h2>08 业务逻辑分层总览</h2>
+    <div class="frame"><img src="08-business-logical-layering.svg" alt="业务逻辑分层总览"></div>
+    <div class="links"><a href="08-business-logical-layering.svg">打开 SVG</a><a href="08-business-logical-layering.mmd">Mermaid 源文件</a></div>
+  </section>
+</body>
+</html>

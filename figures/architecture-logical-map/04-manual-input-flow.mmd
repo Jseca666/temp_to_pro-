@@ -1,0 +1,30 @@
+flowchart LR
+    Human["人类输入设备"]
+    Raw["原始鼠标路径"]
+    QtEvents["Qt 鼠标 / 按键 / 滚轮路径"]
+    Script["脚本与按键映射路径"]
+    Capture["输入采集"]
+    Normalize["输入归一化<br/>快照、增量、上下文"]
+    Intent["手动控制意图"]
+    Dispatch["派发与合并"]
+    Arbiter["控制仲裁器"]
+
+    Human --> Raw --> Capture
+    Human --> QtEvents --> Capture
+    Script --> Capture
+    Capture --> Normalize --> Intent --> Dispatch --> Arbiter
+
+    Cursor["光标 / 自定义模式状态"]
+    Context["控制上下文<br/>帧基准、代际、输入纪元"]
+    Cursor -. 状态 .-> Normalize
+    Context -. 附着到 .-> Normalize
+
+    classDef input fill:#DCFCE7,stroke:#16A34A,color:#0F172A
+    classDef intent fill:#DBEAFE,stroke:#2563EB,color:#0F172A
+    classDef state fill:#F1F5F9,stroke:#64748B,color:#0F172A,stroke-dasharray:4 3
+    classDef control fill:#FFEDD5,stroke:#EA580C,color:#0F172A
+
+    class Human,Raw,QtEvents,Script,Capture input
+    class Normalize,Intent,Dispatch intent
+    class Cursor,Context state
+    class Arbiter control

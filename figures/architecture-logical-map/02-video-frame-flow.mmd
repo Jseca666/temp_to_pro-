@@ -1,0 +1,33 @@
+flowchart LR
+    Device["设备屏幕状态"]
+    Capture["屏幕采集"]
+    Encode["视频编码"]
+    Socket["视频 socket / ADB 通道"]
+    Receive["桌面接收"]
+    Demux["解复用"]
+    Decode["解码"]
+    Lifetime["帧生命周期<br/>缓冲、租约、GPU 所有权"]
+    Broker["帧分发器<br/>最新状态扇出"]
+    Projection["投影渲染<br/>人眼可见帧"]
+    Overlay["叠加层合成"]
+    AiFrame["AI 帧入口<br/>机器可见帧"]
+
+    Device --> Capture --> Encode --> Socket --> Receive --> Demux --> Decode --> Lifetime --> Broker
+    Broker --> Projection --> Overlay
+    Broker --> AiFrame
+
+    Stale["新鲜度问题<br/>帧龄、队列延迟、丢帧"]
+    Lifetime -. 测量 .-> Stale
+    Broker -. 测量 .-> Stale
+    Projection -. 反馈年龄 .-> Stale
+    AiFrame -. 输入年龄 .-> Stale
+
+    classDef source fill:#F8FAFC,stroke:#334155,color:#0F172A
+    classDef pipe fill:#DBEAFE,stroke:#2563EB,color:#0F172A
+    classDef fanout fill:#DCFCE7,stroke:#16A34A,color:#0F172A
+    classDef diag fill:#F1F5F9,stroke:#64748B,color:#0F172A,stroke-dasharray:4 3
+
+    class Device source
+    class Capture,Encode,Socket,Receive,Demux,Decode,Lifetime pipe
+    class Broker,Projection,Overlay,AiFrame fanout
+    class Stale diag

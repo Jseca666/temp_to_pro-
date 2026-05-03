@@ -1,0 +1,36 @@
+flowchart LR
+    ManualIntent["手动控制意图"]
+    AiIntent["AI 控制意图"]
+    Session["会话与代际闸门"]
+    Owner["所有者与仲裁模型"]
+    Coexist["共存 / 独占策略"]
+    TouchState["触摸运行时状态"]
+    Slots["指针槽位与身份"]
+    Lifecycle["DOWN / MOVE / UP / CANCEL 生命周期"]
+    Serialize["控制消息序列化"]
+    Socket["批量控制 socket"]
+    AndroidReceive["Android 控制接收器"]
+    Mapping["坐标映射"]
+    Injection["触摸注入"]
+    Game["游戏接收触摸"]
+
+    ManualIntent --> Session
+    AiIntent --> Session
+    Session --> Owner --> Coexist --> TouchState --> Slots --> Lifecycle --> Serialize --> Socket --> AndroidReceive --> Mapping --> Injection --> Game
+
+    Reset["重置与清理边界"]
+    Reset -. 清理 .-> Session
+    Reset -. 清理 .-> TouchState
+    Reset -. 释放 .-> Lifecycle
+
+    classDef intent fill:#DBEAFE,stroke:#2563EB,color:#0F172A
+    classDef arb fill:#FFEDD5,stroke:#EA580C,color:#0F172A
+    classDef transport fill:#DCFCE7,stroke:#16A34A,color:#0F172A
+    classDef device fill:#F8FAFC,stroke:#334155,color:#0F172A
+    classDef reset fill:#F1F5F9,stroke:#64748B,color:#0F172A,stroke-dasharray:4 3
+
+    class ManualIntent,AiIntent intent
+    class Session,Owner,Coexist,TouchState,Slots,Lifecycle,Serialize arb
+    class Socket transport
+    class AndroidReceive,Mapping,Injection,Game device
+    class Reset reset

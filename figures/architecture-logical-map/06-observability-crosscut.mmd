@@ -1,0 +1,46 @@
+flowchart TB
+    subgraph Runtime["运行时模块"]
+        Session["会话 / 传输"]
+        Video["视频路径"]
+        Perception["AI 感知"]
+        State["AI 状态建模"]
+        Control["控制仲裁与触摸运行时"]
+        Android["Android 执行"]
+        UI["界面 / 配置"]
+    end
+
+    subgraph Observe["观测验证平面"]
+        Metrics["指标与计数器"]
+        Logs["异步日志"]
+        Probes["探针与回放驱动"]
+        Dumps["Dump 与线程快照"]
+        Evidence["证据归档"]
+    end
+
+    Session -. 输出 .-> Metrics
+    Video -. 输出 .-> Metrics
+    Perception -. 输出 .-> Metrics
+    State -. 输出 .-> Metrics
+    Control -. 输出 .-> Metrics
+    Android -. 输出 .-> Logs
+    UI -. 输出 .-> Logs
+
+    Metrics --> Logs --> Evidence
+    Dumps --> Evidence
+    Probes -. 诊断输入 .-> UI
+    Probes -. 诊断输入 .-> Control
+    Probes -. 诊断输入 .-> Perception
+    Probes --> Evidence
+
+    Rule["平面规则<br/>观察热路径但不阻塞热路径"]
+    Rule -. 约束 .-> Metrics
+    Rule -. 约束 .-> Logs
+    Rule -. 约束 .-> Probes
+
+    classDef runtime fill:#DBEAFE,stroke:#2563EB,color:#0F172A
+    classDef obs fill:#DCFCE7,stroke:#16A34A,color:#0F172A
+    classDef rule fill:#F1F5F9,stroke:#64748B,color:#0F172A,stroke-dasharray:4 3
+
+    class Session,Video,Perception,State,Control,Android,UI runtime
+    class Metrics,Logs,Probes,Dumps,Evidence obs
+    class Rule rule

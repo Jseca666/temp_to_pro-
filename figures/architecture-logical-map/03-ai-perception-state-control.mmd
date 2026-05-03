@@ -1,0 +1,34 @@
+flowchart LR
+    Frame["AI 帧入口"]
+    Timestamp["时间戳与新鲜度"]
+    Preprocess["预处理"]
+    Backend["推理后端"]
+    DecodeNms["YOLO 解码 / NMS"]
+    Raw["原始检测结果"]
+    Bridge["坐标桥接"]
+    Tracker["跟踪器与原始保持"]
+    Grouping["目标分组"]
+    Selection["目标选择"]
+    Lock["锁定 / 重定向状态"]
+    Error["目标误差测量"]
+    Filter["滤波与预测"]
+    ControlLaw["控制律 / PID 命令"]
+    AiCommand["AI 控制意图"]
+    Arbiter["控制仲裁器"]
+
+    Frame --> Timestamp --> Preprocess --> Backend --> DecodeNms --> Raw
+    Raw --> Bridge --> Tracker --> Grouping --> Selection --> Lock --> Error --> Filter --> ControlLaw --> AiCommand --> Arbiter
+
+    Profile["模型、执行后端、识别档案<br/>低频配置"]
+    Profile -. 快照 .-> Backend
+    Profile -. 快照 .-> ControlLaw
+
+    classDef perception fill:#EDE9FE,stroke:#7C3AED,color:#0F172A
+    classDef state fill:#DBEAFE,stroke:#2563EB,color:#0F172A
+    classDef control fill:#FFEDD5,stroke:#EA580C,color:#0F172A
+    classDef config fill:#F1F5F9,stroke:#64748B,color:#0F172A,stroke-dasharray:4 3
+
+    class Frame,Timestamp,Preprocess,Backend,DecodeNms,Raw perception
+    class Bridge,Tracker,Grouping,Selection,Lock state
+    class Error,Filter,ControlLaw,AiCommand,Arbiter control
+    class Profile config

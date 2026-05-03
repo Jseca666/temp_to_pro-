@@ -1,0 +1,938 @@
+{
+    "keyMapNodes": [
+        {
+            "centerPos": {
+                "x": 0.171,
+                "y": 0.764
+            },
+            "downKey": "Key_S",
+            "downOffset": 0.172,
+            "leftKey": "Key_A",
+            "leftOffset": 0.082,
+            "radiusMax": 0.16597736175165942,
+            "radiusMin": 0.10547428956796824,
+            "rightKey": "Key_D",
+            "rightOffset": 0.081,
+            "type": "KMT_STEER_WHEEL",
+            "upKey": "Key_W",
+            "upOffset": 0.17
+        },
+        {
+            "key": "Key_Space",
+            "pos": {
+                "x": 0.949,
+                "y": 0.679
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_Tab",
+            "pos": {
+                "x": 0.036,
+                "y": 0.935
+            },
+            "switchMap": true,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_V",
+            "pos": {
+                "x": 0.336,
+                "y": 0.211
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_Z",
+            "pos": {
+                "x": 0.964,
+                "y": 0.934
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_Control",
+            "pos": {
+                "x": 0.884,
+                "y": 0.95
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_F",
+            "pos": {
+                "x": 0.658,
+                "y": 0.372
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_Y",
+            "pos": {
+                "x": 0.793,
+                "y": 0.386
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_H",
+            "pos": {
+                "x": 0.58,
+                "y": 0.486
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_1",
+            "pos": {
+                "x": 0.444,
+                "y": 0.909
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_2",
+            "pos": {
+                "x": 0.527,
+                "y": 0.938
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_3",
+            "pos": {
+                "x": 0.687,
+                "y": 0.937
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_Right",
+            "pos": {
+                "x": 0.938,
+                "y": 0.452
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_X",
+            "pos": {
+                "x": 0.933,
+                "y": 0.39
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "LeftButton",
+            "pos": {
+                "x": 0.972,
+                "y": 0.785
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "RightButton",
+            "pos": {
+                "x": 0.97,
+                "y": 0.55
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_Q",
+            "pos": {
+                "x": 0.105,
+                "y": 0.373
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_E",
+            "pos": {
+                "x": 0.235,
+                "y": 0.378
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_F2",
+            "pos": {
+                "x": 0.325,
+                "y": 0.675
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_F3",
+            "pos": {
+                "x": 0.68,
+                "y": 0.672
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_F4",
+            "pos": {
+                "x": 0.75,
+                "y": 0.605
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_Escape",
+            "pos": {
+                "x": 0.606,
+                "y": 0.849
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_C",
+            "pos": {
+                "x": 0.695,
+                "y": 0.267
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_Up",
+            "pos": {
+                "x": 0.964,
+                "y": 0.675
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_Down",
+            "pos": {
+                "x": 0.94,
+                "y": 0.845
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "clickNodes": [
+                {
+                    "delay": 0,
+                    "pos": {
+                        "x": 0.324,
+                        "y": 0.662
+                    },
+                    "touch": {
+                        "downPressure": 0.12,
+                        "fallMs": 26,
+                        "holdMs": 38,
+                        "jitterAmp": 0.018,
+                        "jitterHz": 28,
+                        "onsetMs": 18,
+                        "peak": 0.92,
+                        "riseMs": 22,
+                        "upPressure": 0
+                    }
+                }
+            ],
+            "key": "Key_N",
+            "type": "KMT_CLICK_MULTI"
+        },
+        {
+            "key": "Key_Alt",
+            "pos": {
+                "x": 0.97,
+                "y": 0.28
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_J",
+            "pos": {
+                "x": 0.32,
+                "y": 0.52
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_5",
+            "pos": {
+                "x": 0.62,
+                "y": 0.949
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_M",
+            "pos": {
+                "x": 0.15,
+                "y": 0.169
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "clickNodes": [
+                {
+                    "delay": 0,
+                    "pos": {
+                        "x": 0.325,
+                        "y": 0.661
+                    },
+                    "touch": {
+                        "downPressure": 0.12,
+                        "fallMs": 26,
+                        "holdMs": 38,
+                        "jitterAmp": 0.018,
+                        "jitterHz": 28,
+                        "onsetMs": 18,
+                        "peak": 0.92,
+                        "riseMs": 22,
+                        "upPressure": 0
+                    }
+                },
+                {
+                    "delay": 40,
+                    "pos": {
+                        "x": 0.6474122023809521,
+                        "y": 0.2866428571428571
+                    },
+                    "touch": {
+                        "downPressure": 0.12,
+                        "fallMs": 26,
+                        "holdMs": 38,
+                        "jitterAmp": 0.018,
+                        "jitterHz": 28,
+                        "onsetMs": 18,
+                        "peak": 0.92,
+                        "riseMs": 22,
+                        "upPressure": 0
+                    }
+                }
+            ],
+            "key": "Key_G",
+            "type": "KMT_CLICK_MULTI"
+        },
+        {
+            "key": "MiddleButton",
+            "pos": {
+                "x": 0.721,
+                "y": 0.436
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "BackButton",
+            "pos": {
+                "x": 0.796,
+                "y": 0.26
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_4",
+            "pos": {
+                "x": 0.85,
+                "y": 0.368
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "clickNodes": [
+                {
+                    "delay": 40,
+                    "pos": {
+                        "x": 0.96,
+                        "y": 0.059
+                    },
+                    "touch": {
+                        "downPressure": 0.12,
+                        "fallMs": 26,
+                        "holdMs": 38,
+                        "jitterAmp": 0.018,
+                        "jitterHz": 28,
+                        "onsetMs": 18,
+                        "peak": 0.92,
+                        "riseMs": 22,
+                        "upPressure": 0
+                    }
+                },
+                {
+                    "delay": 80,
+                    "pos": {
+                        "x": 0.914,
+                        "y": 0.161
+                    },
+                    "touch": {
+                        "downPressure": 0.12,
+                        "fallMs": 26,
+                        "holdMs": 38,
+                        "jitterAmp": 0.018,
+                        "jitterHz": 28,
+                        "onsetMs": 18,
+                        "peak": 0.92,
+                        "riseMs": 22,
+                        "upPressure": 0
+                    }
+                },
+                {
+                    "delay": 500,
+                    "pos": {
+                        "x": 0.914,
+                        "y": 0.261
+                    },
+                    "touch": {
+                        "downPressure": 0.12,
+                        "fallMs": 26,
+                        "holdMs": 38,
+                        "jitterAmp": 0.018,
+                        "jitterHz": 28,
+                        "onsetMs": 18,
+                        "peak": 0.92,
+                        "riseMs": 22,
+                        "upPressure": 0
+                    }
+                }
+            ],
+            "key": "Key_B",
+            "type": "KMT_CLICK_MULTI"
+        },
+        {
+            "key": "ForwardButton",
+            "pos": {
+                "x": 0.853,
+                "y": 0.183
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "key": "Key_T",
+            "pos": {
+                "x": 0.305,
+                "y": 0.942
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "LeftButton",
+            "pos": {
+                "x": 0.06096598877980366,
+                "y": 0.5596072931276299
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "RightButton",
+            "pos": {
+                "x": 0.9595108695652174,
+                "y": 0.7391304347826086
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_Space",
+            "pos": {
+                "x": 0.9604488078541374,
+                "y": 0.8653576437587657
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_Z",
+            "pos": {
+                "x": 0.9098001402524544,
+                "y": 0.9621318373071528
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_Control",
+            "pos": {
+                "x": 0.8122545582047686,
+                "y": 0.9467040673211782
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_R",
+            "pos": {
+                "x": 0.7587920757363253,
+                "y": 0.8653576437587657
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_F3",
+            "pos": {
+                "x": 0.6837570126227208,
+                "y": 0.6816269284712482
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_F2",
+            "pos": {
+                "x": 0.33765778401122015,
+                "y": 0.6956521739130435
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_1",
+            "pos": {
+                "x": 0.4549000701262272,
+                "y": 0.9298737727910238
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_2",
+            "pos": {
+                "x": 0.5421283309957924,
+                "y": 0.9340813464235624
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_3",
+            "pos": {
+                "x": 0.6893846423562413,
+                "y": 0.917251051893408
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_4",
+            "pos": {
+                "x": 0.9060483870967742,
+                "y": 0.7124824684431977
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_X",
+            "pos": {
+                "x": 0.9491935483870968,
+                "y": 0.638148667601683
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_Escape",
+            "pos": {
+                "x": 0.602156381486676,
+                "y": 0.7657784011220196
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_F4",
+            "pos": {
+                "x": 0.754102384291725,
+                "y": 0.603085553997195
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_Alt",
+            "pos": {
+                "x": 0.8572755960729314,
+                "y": 0.7335203366058906
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_V",
+            "pos": {
+                "x": 0.66875,
+                "y": 0.7741935483870964
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_Y",
+            "pos": {
+                "x": 0.8094407433380084,
+                "y": 0.7180925666199158
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_C",
+            "pos": {
+                "x": 0.4639709941436253,
+                "y": 0.11225414078674952
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_F",
+            "pos": {
+                "x": 0.4717257339252323,
+                "y": 0.11386120016028849
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_Q",
+            "pos": {
+                "x": 0.13318723702664798,
+                "y": 0.5021037868162692
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "Key_E",
+            "pos": {
+                "x": 0.18946353436185132,
+                "y": 0.5049088359046283
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        },
+        {
+            "androidKey": 0,
+            "key": "MiddleButton",
+            "pos": {
+                "x": 0.9051104488078542,
+                "y": 0.6311360448807855
+            },
+            "switchMap": false,
+            "touch": {
+                "downPressure": 0.12,
+                "fallMs": 26,
+                "holdMs": 38,
+                "jitterAmp": 0.018,
+                "jitterHz": 28,
+                "onsetMs": 18,
+                "peak": 0.92,
+                "riseMs": 22,
+                "upPressure": 0
+            },
+            "type": "KMT_CLICK"
+        }
+    ],
+    "mouseMoveMap": {
+        "anchoredLook": {
+            "anchorPos": {
+                "x": 0.30389200561009816,
+                "y": 0.9158485273492286
+            },
+            "key": "Key_T",
+            "switchMap": false
+        },
+        "autoSensitivity": {
+            "desktopDpiX": 1200,
+            "desktopDpiY": 1200,
+            "enabled": true,
+            "mouseDpi": 1200
+        },
+        "freeLook": {
+            "centerPos": {
+                "x": 0.7164381955227743,
+                "y": 0.3557945969411607
+            },
+            "height": 0.4163978494623656,
+            "width": 0.5193525168219464
+        },
+        "speedRatioX": 0.25,
+        "speedRatioY": 0.25
+    },
+    "switchKey": "Key_QuoteLeft",
+    "switchKeyPos": {
+        "x": 0.5,
+        "y": 0.526
+    }
+}
